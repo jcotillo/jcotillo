@@ -1,3 +1,5 @@
+  <p align="center"><img src="assets/julissa-wave.gif" width="240" alt="A wooden figure of Julissa in round glasses, waving and holding a lime green stamp" /></p>
+
   <h1 align="center">Hey, I'm Julissa ✨</h1>
   <h3 align="center">Cofounder @ <a href="https://practical.works">Practical Works</a> · I build production agent fleets and the harnesses that keep them honest</h3>
 
